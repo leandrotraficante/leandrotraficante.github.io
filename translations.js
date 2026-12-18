@@ -60,11 +60,6 @@ const translations = {
                 desc: 'Medical appointments management system built with <strong>Node.js</strong> and <strong>Express</strong>. Supports role-based access (Admin, Doctor, Patient), appointment scheduling workflows, and structured doctor–patient management. Uses <strong>MongoDB</strong> for data persistence and follows <strong>MVC</strong> architecture.',
                 objective: '<strong>Objective:</strong> Design a secure and structured appointment management system with clear role boundaries and maintainable separation of concerns.'
             },
-            library: {
-                title: 'Personal Library API',
-                desc: 'REST API for managing a personal book library built with <strong>Node.js</strong> and <strong>Express</strong>. Includes advanced filtering, pagination, external book import via <strong>Google Books API</strong>, and structured data modeling with <strong>MongoDB</strong> and <strong>Mongoose</strong>.',
-                objective: '<strong>Objective:</strong> Build a modular and extensible API with clear separation between business logic and data access, enabling flexible queries and maintainable system evolution.'
-            },
             pilot: 'Pilot in production',
             landing: 'Landing',
             viewCode: 'View Code',
@@ -152,11 +147,6 @@ const translations = {
                 title: 'Sistema de Turnos Médicos',
                 desc: 'Sistema de gestión de turnos médicos construido con <strong>Node.js</strong> y <strong>Express</strong>. Soporta acceso por roles (Admin, Doctor, Paciente), flujos de agendamiento y gestión estructurada doctor-paciente. Usa <strong>MongoDB</strong> para persistencia de datos y sigue arquitectura <strong>MVC</strong>.',
                 objective: '<strong>Objetivo:</strong> Diseñar un sistema de gestión de turnos seguro y estructurado con límites de roles claros y separación de responsabilidades mantenible.'
-            },
-            library: {
-                title: 'API de Biblioteca Personal',
-                desc: 'API REST para gestionar una biblioteca personal de libros construida con <strong>Node.js</strong> y <strong>Express</strong>. Incluye filtrado avanzado, paginación, importación externa de libros vía <strong>Google Books API</strong> y modelado de datos estructurado con <strong>MongoDB</strong> y <strong>Mongoose</strong>.',
-                objective: '<strong>Objetivo:</strong> Construir una API modular y extensible con separación clara entre lógica de negocio y acceso a datos, permitiendo consultas flexibles y evolución mantenible del sistema.'
             },
             pilot: 'Piloto en producción',
             landing: 'Landing',
