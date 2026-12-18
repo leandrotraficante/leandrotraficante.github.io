@@ -179,14 +179,34 @@ nav a.active{
 
 .menu-toggle {
     display: none;
-    font-size: 2.4rem;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    font-size: 2.2rem;
     color: var(--accent-color);
     cursor: pointer;
-    transition: 0.3s ease;
+    appearance: none;
+    transition: color 0.3s ease, background-color 0.3s ease;
 }
 
 .menu-toggle:hover {
     color: var(--dark-accent);
+    background: transparent;
+}
+
+[data-theme="dark"] .menu-toggle {
+    background: transparent;
+    color: var(--text-light);
+}
+
+[data-theme="dark"] .menu-toggle:hover {
+    color: var(--accent-color);
+    background: rgba(245, 194, 231, 0.12);
 }
 
 /* Focus styles for accessibility */
@@ -879,16 +899,42 @@ section{
         var(--card-bg) 100%);
 }
 
-.project-image--logo,
-[data-theme="dark"] .project-image--logo {
-    background: #faf8f5;
+.project-image--logo {
+    padding: 2.8rem;
 }
 
-.project-image img.project-logo {
+.project-image--logo::before,
+.project-item:hover .project-image--logo::before {
+    content: none;
+}
+
+.project-image img.project-logo,
+.project-item:nth-child(odd) .project-image img.project-logo,
+.project-item:nth-child(even) .project-image img.project-logo {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 280px;
+    min-height: 0 !important;
+    aspect-ratio: 1;
     object-fit: contain;
     object-position: center;
-    padding: 2.4rem 1.6rem;
-    background-color: #faf8f5;
+    padding: 0;
+    background-color: transparent;
+    border-radius: 0 !important;
+    filter: none;
+    transition: none;
+}
+
+.project-item:hover .project-image img.project-logo {
+    transform: none;
+    filter: none;
+}
+
+[data-theme="dark"] .project-image img.project-logo,
+[data-theme="dark"] .project-item:hover .project-image img.project-logo {
+    filter: invert(1);
+    transform: none;
 }
 
 [data-theme="dark"] .project-content {
@@ -1120,7 +1166,8 @@ section{
         font-size: 1.4rem;
     }
 
-    .theme-toggle {
+    .theme-toggle,
+    .menu-toggle {
         width: 40px;
         height: 40px;
         font-size: 1.6rem;
