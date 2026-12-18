@@ -47,8 +47,8 @@ const translations = {
         },
         projects: {
             notif: {
-                title: 'Smart Event-Driven Notification Engine',
-                desc: 'Multi-tenant notification system that automatically sends alerts for last-minute availability and opportunity events. Built with <strong>NestJS</strong> and <strong>TypeScript</strong>, uses <strong>PostgreSQL</strong> for data storage, processes notifications asynchronously with <strong>Redis</strong> and <strong>BullMQ</strong>, and supports Email, Push, and WhatsApp channels. Features automatic retry mechanisms, duplicate prevention, resilience patterns, and tenant isolation.'
+                title: 'SAERO',
+                desc: 'Multi-tenant operator panel for last-minute openings. Publishing a slot builds a candidate queue by location and tags, ranked with a fixed, explainable rule. The operator selects up to five people, edits the message, and sends each WhatsApp from their own phone through a <strong>wa.me</strong> link. Every sent notice gets an outcome — showed up, no-show, or no reply — before the event can close. <strong>NestJS</strong>, <strong>TypeScript</strong>, <strong>PostgreSQL</strong>, <strong>Redis</strong>, and a <strong>React</strong> panel.'
             },
             flight: {
                 title: 'Flights Search Service',
@@ -65,7 +65,7 @@ const translations = {
                 desc: 'REST API for managing a personal book library built with <strong>Node.js</strong> and <strong>Express</strong>. Includes advanced filtering, pagination, external book import via <strong>Google Books API</strong>, and structured data modeling with <strong>MongoDB</strong> and <strong>Mongoose</strong>.',
                 objective: '<strong>Objective:</strong> Build a modular and extensible API with clear separation between business logic and data access, enabling flexible queries and maintainable system evolution.'
             },
-            inProgress: 'In Progress',
+            pilot: 'Pilot in production',
             viewCode: 'View Code',
             liveDemo: 'Live Demo'
         },
@@ -139,8 +139,8 @@ const translations = {
         },
         projects: {
             notif: {
-                title: 'Motor de Notificaciones por Eventos',
-                desc: 'Sistema de notificaciones multi-tenant que envía alertas automáticas por disponibilidad de último momento y eventos de oportunidad. Construido con <strong>NestJS</strong> y <strong>TypeScript</strong>, usa <strong>PostgreSQL</strong> para almacenamiento, procesa notificaciones asincrónicamente con <strong>Redis</strong> y <strong>BullMQ</strong>, y soporta canales de Email, Push y WhatsApp. Incluye mecanismos de reintento automático, prevención de duplicados, patrones de resiliencia y aislamiento de tenants.'
+                title: 'SAERO',
+                desc: 'Panel multi-tenant para quien opera el negocio: publica un hueco de último momento y el sistema arma la cola por sede y tags, ordenada con una regla fija y explicable. El operador elige hasta cinco personas, ajusta el mensaje y envía cada WhatsApp desde su propio teléfono con un link <strong>wa.me</strong>. Cada aviso enviado queda con un resultado — se presentó, no se presentó o sin respuesta — antes de poder cerrar el evento. <strong>NestJS</strong>, <strong>TypeScript</strong>, <strong>PostgreSQL</strong>, <strong>Redis</strong> y panel en <strong>React</strong>.'
             },
             flight: {
                 title: 'Servicio de Búsqueda de Vuelos',
@@ -157,7 +157,7 @@ const translations = {
                 desc: 'API REST para gestionar una biblioteca personal de libros construida con <strong>Node.js</strong> y <strong>Express</strong>. Incluye filtrado avanzado, paginación, importación externa de libros vía <strong>Google Books API</strong> y modelado de datos estructurado con <strong>MongoDB</strong> y <strong>Mongoose</strong>.',
                 objective: '<strong>Objetivo:</strong> Construir una API modular y extensible con separación clara entre lógica de negocio y acceso a datos, permitiendo consultas flexibles y evolución mantenible del sistema.'
             },
-            inProgress: 'En Progreso',
+            pilot: 'Piloto en producción',
             viewCode: 'Ver Código',
             liveDemo: 'Ver Demo'
         },

@@ -337,49 +337,41 @@
       </h2>
       <div class="projects-container">
         <div class="project-item">
-          <div class="project-image">
+          <div class="project-image project-image--logo">
             <img
-              src="./notif.png"
-              class="api-image"
-              alt="Smart Event-Driven Notification Engine"
+              src="./saero.png"
+              class="project-logo"
+              alt="SAERO"
               loading="lazy"
             />
           </div>
           <div class="project-content">
-            <h3 data-i18n="projects.notif.title">
-              Smart Event-Driven Notification Engine
-            </h3>
+            <h3 data-i18n="projects.notif.title">SAERO</h3>
             <p data-i18n="projects.notif.desc" data-i18n-html>
-              Multi-tenant notification system that automatically sends alerts
-              for last-minute availability and opportunity events. Built with
-              <strong>NestJS</strong> and <strong>TypeScript</strong>, uses
-              <strong>PostgreSQL</strong> for data storage, processes
-              notifications asynchronously with <strong>Redis</strong> and
-              <strong>BullMQ</strong>, and supports Email, Push, and WhatsApp
-              channels. Features automatic retry mechanisms, duplicate
-              prevention, resilience patterns, and tenant isolation.
+              Multi-tenant operator panel for last-minute openings. Publishing
+              a slot builds a candidate queue by location and tags, ranked with
+              a fixed, explainable rule. The operator selects up to five
+              people, edits the message, and sends each WhatsApp from their own
+              phone through a <strong>wa.me</strong> link. Every sent notice
+              gets an outcome — showed up, no-show, or no reply — before the
+              event can close. <strong>NestJS</strong>,
+              <strong>TypeScript</strong>, <strong>PostgreSQL</strong>,
+              <strong>Redis</strong>, and a <strong>React</strong> panel.
             </p>
             <div class="project-tech">
               <span>NestJS</span>
               <span>TypeScript</span>
+              <span>React</span>
               <span>PostgreSQL</span>
               <span>Redis</span>
-              <span>BullMQ</span>
               <span>JWT</span>
-              <span>Cockatiel</span>
-              <span>Pino</span>
-              <span>Swagger</span>
               <span>Docker Compose</span>
             </div>
             <div class="project-links">
-              <a
-                href="#"
-                class="btn btn-small in-progress-btn"
-                style="opacity: 0.6; cursor: not-allowed; pointer-events: none"
-              >
-                <i class="fas fa-hard-hat"></i>
-                <span data-i18n="projects.inProgress">In Progress</span>
-              </a>
+              <span class="project-status project-status--pilot">
+                <i class="fas fa-circle" aria-hidden="true"></i>
+                <span data-i18n="projects.pilot">Pilot in production</span>
+              </span>
             </div>
           </div>
         </div>
