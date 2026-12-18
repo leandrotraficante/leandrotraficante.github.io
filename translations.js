@@ -66,6 +66,7 @@ const translations = {
                 objective: '<strong>Objective:</strong> Build a modular and extensible API with clear separation between business logic and data access, enabling flexible queries and maintainable system evolution.'
             },
             pilot: 'Pilot in production',
+            landing: 'Landing',
             viewCode: 'View Code',
             liveDemo: 'Live Demo'
         },
@@ -158,6 +159,7 @@ const translations = {
                 objective: '<strong>Objetivo:</strong> Construir una API modular y extensible con separación clara entre lógica de negocio y acceso a datos, permitiendo consultas flexibles y evolución mantenible del sistema.'
             },
             pilot: 'Piloto en producción',
+            landing: 'Landing',
             viewCode: 'Ver Código',
             liveDemo: 'Ver Demo'
         },
